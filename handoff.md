@@ -1,14 +1,15 @@
 # 生字翻翻卡 · 交接
 
 ## ⏯️ 目前做到哪
-刚开工：方案待老师确认（教学目标／学生困难假设／核心玩法）。
+2026-12-03 老师在班上急用，跳过方案关口直接做出可用版：选一／二年级 → 选单元 → 田字格闪卡，点卡翻出拼音＋课名，「再练练／会读了」，结束页列出多练的字。
+- 线上：https://kongsi-idea.github.io/tahun1to2-bc-shizi/ （kongsi-idea 的 Vercel 帐号 12-03 整个 DEPLOYMENT_DISABLED／402，所以先放 GitHub Pages）
 
 ## 🚦 目前状态
-- 课本出处：待补（页码／单元）
+- 课本出处：资料库 一年级华文课本.md、二年级华文课本.md 每课「生字：」行（含拼音，572＋516 字）；二年级第十七～二十二单元每单元只有一篇课文，课本本来如此
 - DSKP 对照：待补（只写本机官方 PDF 核对过的代码）
 
 ## ➡️ 下一步
-1. 老师确认方案后动工。
+1. Vercel 恢复后改部署到 tahun1to2-bc-shizi.vercel.app 并上架 Hub（封面、缩图、tools-status 都还没做；tools-status.json 读出来是空的，疑似 iCloud 未下载）。
 
 ## 📋 上架前要备齐（Hub 登记在 kongsi-idea/data/tools.js，规则见 teaching-tools/agents.md）
 - [ ] `standards` 能解析出主题（主题标在 dskp-index.js 节点上，同一内容跨年级同一个词；综合复习等例外才用 `topicOverride`）
